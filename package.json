@@ -1,6 +1,6 @@
 {
   "name": "spenser-dewey",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "homepage": "https://Spenser-Dewey.github.io",
   "dependencies": {
@@ -9,7 +9,7 @@
     "@testing-library/user-event": "^13.5.0",
     "bootstrap": "^5.2.3",
     "gh-pages": "^5.0.0",
-    "react": "^18.2.0",
+    "react": "^18.3.1",
     "react-bootstrap": "^2.7.4",
     "react-dom": "^18.2.0",
     "react-lazy-load": "^4.0.1",

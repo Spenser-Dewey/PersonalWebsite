@@ -12,21 +12,24 @@ function App() {
   return (
     <>
       <Suspense fallback={<Navbar> <div className="container">Loading...</div> </Navbar>}>
-       <Routes>
-          <Route path="/about" element={<>
-            <header className="App-header">
-              <Navbar/>
-            </header>
-            <div className="bg-dark text-white main">
-              <Outlet />
-            </div>
-          </>}>
+        <Routes>
+          <Route path="/" element={
+            <>
+              <header className="App-header">
+                <Navbar/>
+              </header>
+              <div className="bg-dark text-white main">
+                <Outlet />
+              </div>
+            </>
+          }>
             <Route index element={<Home />} />
             <Route path="projects" element={<Projects />} />
             <Route path="links" element={<Links />} />
           </Route>
-          <Route path="*" element={<Navigate to="/about" />}></Route>
-       </Routes>
+          <Route path="/about" element={<Navigate to="/" />} />
+          <Route path="*" element={<Navigate to="/" />} />
+        </Routes>
       </Suspense>
     </>
   );

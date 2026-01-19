@@ -19,6 +19,33 @@ $theme-colors: (
   "dark":       $dark
 );
 
+@font-face {
+    font-family: "Titillium";
+    src:
+      // url("../fonts/Titillium-Regular.woff2") format("woff2"),
+      // url("../fonts/Titillium-Regular.woff") format("woff"),
+      url("../fonts/Titillium-Regular.otf") format("opentype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+  font-family: "Titillium";
+  src:
+    // url("../fonts/Titillium-Bold.woff2") format("woff2"),
+    // url("../fonts/Titillium-Bold.woff") format("woff"),
+    url("../fonts/Titillium-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+
+$font-family-sans-serif: titillium, Arial, sans-serif;
+$font-family-monospace: "Courier New", Courier, monospace;
+$font-family-base: $font-family-sans-serif;
+
 .project {
   @include gradient-x(map.get($theme-colors, "primary"), $purple-600, 50%, 100%);
   transition: box-shadow 0.2s linear;
@@ -42,7 +69,6 @@ h1:after {
 }
 
 .selfie {
-  float: left;
   border-radius: 10%;
   border: 4px dashed map.get($theme-colors, "secondary");
 }
